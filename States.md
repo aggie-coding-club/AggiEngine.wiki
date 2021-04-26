@@ -18,7 +18,7 @@ class ExampleState(ag.State):
         print("Updated!")
 
 
-state = ag.State("test.ui")
+state = ExampleState("test.ui")
 app = ag.Application(state)
 app.run()
 ```
