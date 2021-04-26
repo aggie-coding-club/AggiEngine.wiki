@@ -22,4 +22,4 @@ state = ag.State("test.ui")
 app = ag.Application(state)
 app.run()
 ```
-In the above script, you can see an example of the start event and one of AggiEngine's game loops. Start is called whenever the State begins running. Where as update every time a frame is rendered.
+In the above script, you can see an example of the start event and one of AggiEngine's game loops. Start is called whenever the State begins running. Whereas update every time a frame is rendered.
